@@ -1,0 +1,9 @@
+{
+  "tool_version": "0.1.0",
+  "evidence_sha256": "0484a49ddadb3c7f061ee18412e533497735383fe9cbbb236550123b8d9bf627",
+  "evidence_rows": 4511,
+  "unique_profiles": 1795,
+  "prepared_hgvs": 537,
+  "rejected_profiles": 1258,
+  "mapping_limitation": "Gene/protein-only descriptions are transcript-ambiguous. Unique mapping means unique in the supplied VEP file, not confirmed unique in the genome. Coordinates require independent verification before downstream research use."
+}

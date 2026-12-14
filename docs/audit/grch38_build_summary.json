@@ -1,0 +1,24 @@
+{
+  "tool_version": "0.1.0",
+  "declared_assembly": "GRCh38",
+  "vep_version": "v114.0",
+  "evidence_sha256": "0484a49ddadb3c7f061ee18412e533497735383fe9cbbb236550123b8d9bf627",
+  "vep_sha256": "30b4efae3f2c613360a5caea57874702b9f9c64d6ac1becc2bb658b308052271",
+  "evidence_rows": 4511,
+  "supported_profiles": 537,
+  "vcf_records": 1520,
+  "retained_profiles": 428,
+  "retained_genomic_snvs": 427,
+  "transcript_evidence_rows": 5106,
+  "retained_evidence_items": 993,
+  "rejected_vcf_records": 499,
+  "rejection_reasons": {
+    "no_exact_supported_profile": 457,
+    "no_matching_protein_transcript": 15,
+    "non_biallelic_snv": 27
+  },
+  "unmapped_or_rejected_profiles": 109,
+  "mapping_limitation": "Gene/protein-only descriptions are transcript-ambiguous. Unique mapping means unique in the supplied VEP file, not confirmed unique in the genome. Coordinates require independent verification before downstream research use.",
+  "evidence_policy": "All input evidence statuses and flags are preserved; no clinical ranking.",
+  "database_score": "1 = database membership only; not a pathogenicity or clinical evidence score."
+}

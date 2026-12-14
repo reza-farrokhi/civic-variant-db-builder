@@ -1,0 +1,9 @@
+molecular_profile	molecular_profile_id	evidence_id	disease	evidence_type	evidence_direction	evidence_level	significance	evidence_status	is_flagged	therapies	citation_id	evidence_civic_url
+DEMO1 V10F	DEMO_MP1	DEMO_E1	Example Disease Alpha	Predictive	Supports	B	Sensitivity	accepted	false	Example Therapy A	DEMO_C1	
+DEMO1 V10F	DEMO_MP1	DEMO_E2	Example Disease Beta	Predictive	Does Not Support	C	Sensitivity	submitted	true	Example Therapy B	DEMO_C2	
+DEMO1 R20H	DEMO_MP2	DEMO_E3	Example Disease Gamma	Functional	Supports	D	Gain of Function	accepted	false		DEMO_C3	
+DEMO2 L30P	DEMO_MP3	DEMO_E4	Example Disease Delta	Functional	Supports	D	Loss of Function	accepted	false		DEMO_C4	
+DEMO3 A40T	DEMO_MP4	DEMO_E5	Example Disease Epsilon	Functional	Supports	D	Unknown	accepted	false		DEMO_C5	
+DEMO4 W50*	DEMO_MP5	DEMO_E6	Example Disease Zeta	Functional	Supports	D	Loss of Function	accepted	false		DEMO_C6	
+DEMO5 C60S	DEMO_MP6	DEMO_E7	Example Disease Eta	Functional	Supports	D	Unknown	accepted	false		DEMO_C7	
+DEMO1 amplification	DEMO_MP7	DEMO_E8	Example Disease Theta	Predictive	Supports	B	Sensitivity	accepted	false	Example Therapy C	DEMO_C8	

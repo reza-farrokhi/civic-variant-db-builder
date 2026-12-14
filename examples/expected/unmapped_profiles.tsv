@@ -1,0 +1,4 @@
+source_hgvs	reason
+DEMO2:p.L30P	all_records_rejected
+DEMO3:p.A40T	all_records_rejected
+DEMO5:p.C60S	absent_from_vep

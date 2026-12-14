@@ -1,0 +1,4 @@
+source_hgvs	chrom	pos	ref	alt	reason
+DEMO2:p.L30P	2	300	T	C	multiple_observed_genomic_mappings
+DEMO2:p.L30P	2	301	T	C	multiple_observed_genomic_mappings
+DEMO3:p.A40T	3	400	GG	AA	non_biallelic_snv

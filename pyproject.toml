@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civic-variant-db-builder"
+version = "0.1.0"
+description = "Build an auditable CIViC-derived SNV membership database from VEP output."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Reza Farrokhi" }]
+dependencies = []
+keywords = ["bioinformatics", "CIViC", "VEP", "ANNOVAR", "variant-annotation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.scripts]
+civic-variant-db = "civic_variant_db.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/reza-farrokhi/civic-variant-db-builder"
+
+[tool.setuptools.packages.find]
+include = ["civic_variant_db*"]

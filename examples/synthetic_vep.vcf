@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##INFO=<ID=CSQ,Number=.,Type=String,Description="Synthetic test annotations, deliberately reordered. Format: Allele|Protein_position|SYMBOL|Consequence|Feature|IMPACT|Amino_acids|Feature_type|CDS_position">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+1	100	DEMO1:p.V10F	G	T	.	.	CSQ=T|999|DEMO1|missense_variant|DEMO_TRANSCRIPT_WRONG|MODERATE|V/F|Transcript|10,T|10|DEMO1|missense_variant|DEMO_TRANSCRIPT_1|MODERATE|V/F|Transcript|30,T|10|DEMO1|missense_variant|DEMO_TRANSCRIPT_2|MODERATE|V/F|Transcript|30
+1	200	DEMO1:p.R20H	G	A	.	.	CSQ=A|20|DEMO1|missense_variant|DEMO_TRANSCRIPT_1|MODERATE|R/H|Transcript|60
+2	300	DEMO2:p.L30P	T	C	.	.	CSQ=C|30|DEMO2|missense_variant|DEMO_TRANSCRIPT_3|MODERATE|L/P|Transcript|90
+2	301	DEMO2:p.L30P	T	C	.	.	CSQ=C|30|DEMO2|missense_variant|DEMO_TRANSCRIPT_3|MODERATE|L/P|Transcript|90
+3	400	DEMO3:p.A40T	GG	AA	.	.	CSQ=AA|40|DEMO3|missense_variant|DEMO_TRANSCRIPT_4|MODERATE|A/T|Transcript|120
+4	500	DEMO4:p.W50*	G	A	.	.	CSQ=A|50|DEMO4|stop_gained|DEMO_TRANSCRIPT_5|HIGH|W/*|Transcript|150
